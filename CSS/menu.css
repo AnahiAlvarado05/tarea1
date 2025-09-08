@@ -1,0 +1,162 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background: #f7f7f7;
+    color: #222;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 40px 0 10px 0;
+    background: #f7f7f7;
+}
+
+header h1 {
+    font-size: 2em;
+    color: #2d4d6a;
+    font-weight: bold;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #4a7eb6;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+/* NAVBAR */
+.navbar-superior {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #5c7fa3;
+    padding: 12px 0;
+    margin-bottom: 30px;
+}
+
+.navbar-superior a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.05em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: color 0.2s;
+}
+
+.navbar-superior a:hover {
+    color: #ffe082;
+}
+
+/* TITULOS DE BLOQUES */
+h2 {
+    color: #2d4d6a;
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 30px 0 10px 0;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    letter-spacing: 1px;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #bfc7d1;
+    margin: 0 auto 25px auto;
+    width: 80%;
+}
+
+/* GRID DE TARJETAS */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 32px;
+    max-width: 1100px;
+    margin: 0 auto 40px auto;
+    padding: 0 20px;
+}
+
+/* TARJETAS */
+.menu-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(44, 62, 80, 0.10);
+    padding: 32px 18px 22px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.18s, box-shadow 0.18s;
+    min-height: 180px;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+    background: #e3ecf7;
+}
+
+.menu-card .emoji {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+.menu-card h3 {
+    font-size: 1.1em;
+    margin-bottom: 8px;
+    color: #2d4d6a;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: center;
+}
+
+.menu-card h3 a {
+    color: #2d4d6a;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.menu-card h3 a:hover {
+    color: #4a7eb6;
+    text-decoration: underline;
+}
+
+.menu-card p {
+    color: #222;
+    font-size: 1em;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 0;
+}
+
+/* FOOTER */
+footer {
+    background: #2d4d6a;
+    color: #ffffff; 
+    text-align: center;
+    padding: 25px 0 15px 0;
+    font-size: 0.95em;
+    margin-top: 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 0 5px;
+    }
+    h2 {
+        font-size: 1.15em;
+    }
+    .menu-card {
+        padding: 22px 8px 16px 8px;
+    }
+}
